@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs*/
+*.pt
+*.npz
+*.log
+*.egg-info/
+*.parquet
+scalability/nested_keys/queries/
+scalability/nested_keys/data/
+scalability/large_tables/queries/
+scalability/large_tables/truths/
+out=*/
+
+# drawn figures: regenerate with the graphs/*_fig.py scripts
+graphs/figures/
+# ... and the ablation's with `just ablation-figs` (ablation/fig_ablation.py, fig_single.py) from results*/ablation.json
+ablation/figures*/
+
+# downloaded datasets
+/data/

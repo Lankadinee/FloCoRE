@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipestyle SYSTEM "ipe.dtd">
+<!--
+  FloCoRE paper style for Ipe figures: PVLDB template
+  (\documentclass[sigconf, nonacm]{acmart} + pvldb.sty, acmart v2.19, pdflatex).
+
+  * Preamble = the fonts acmart.cls v2.19 loads on the pdflatex path
+    (acmart.cls lines 802-805) + math packages for figure labels (amsmath, euscript, bm).
+  * Text sizes follow acmart sigconf (9pt body), measured with this repo's
+    acmart.cls + pvldb.sty on 2026-11-22:
+      \tiny 5/6  \scriptsize 6/7  \footnotesize 7/8  \small 8/10
+      \normalsize 9/11  \large 10/12  \Large 10.95/13  \LARGE 12/14
+  * Colours = the palette of the FloCoRE figures (from the SIGMOD sigconf.tex).
+  * Units are bp (1 bp = 1.00375 TeX pt):
+      \textwidth   506.295pt = 504.40bp  (figure*)
+      \columnwidth 241.147pt = 240.25bp  (figure)
+-->
+<ipestyle name="flocore">
+<preamble>
+\usepackage[T1]{fontenc}
+\usepackage[tt=false, type1=true]{libertine}
+\usepackage[varqu]{zi4}
+\usepackage{amsmath}
+\usepackage[libertine]{newtxmath}
+\usepackage[mathscr]{euscript}
+\usepackage{bm}
+\usepackage{dsfont}% \mathds{1} indicator (newtxmath has no blackboard 1)
+\makeatletter
+\renewcommand\tiny{\@setfontsize\tiny{5}{6}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{6}{7}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{7}{8}}
+\renewcommand\small{\@setfontsize\small{8}{10}}
+\renewcommand\normalsize{\@setfontsize\normalsize{9}{11}}
+\renewcommand\large{\@setfontsize\large{10}{12}}
+\renewcommand\Large{\@setfontsize\Large{10.95}{13}}
+\renewcommand\LARGE{\@setfontsize\LARGE{12}{14}}
+\makeatother
+\normalsize
+\AtBeginDocument{\normalsize}
+</preamble>
+<!-- grey frame in the editor = \textwidth; crop=yes trims the PDF to the drawing -->
+<layout paper="504.4 300" origin="0 0" frame="504.4 300" crop="yes"/>
+<!-- line colours (same as the paper's TikZ figures) -->
+<color name="cfmBlue" value="0.122 0.467 0.706"/>
+<color name="cfmOrange" value="0.902 0.494 0.133"/>
+<color name="cfmGreen" value="0.153 0.682 0.376"/>
+<color name="cfmTeal" value="0.090 0.635 0.722"/>
+<color name="cfmPurple" value="0.557 0.267 0.678"/>
+<color name="cfmRed" value="0.839 0.271 0.255"/>
+<color name="pRed" value="0.753 0.224 0.169"/>
+<!-- box fills -->
+<color name="hdrOr" value="0.980 0.843 0.675"/>
+<color name="purpBox" value="0.953 0.941 0.980"/>
+<color name="purpBox2" value="0.965 0.925 0.984"/>
+<color name="grnBox" value="0.953 0.973 0.933"/>
+<color name="grnBox2" value="0.918 0.953 0.925"/>
+<color name="blueBox" value="0.918 0.949 0.984"/>
+<color name="orBox" value="0.992 0.922 0.851"/>
+<color name="qBox" value="0.969 0.980 1.000"/>
+<color name="jbox" value="0.918 0.941 0.969"/>
+<!-- extra alignment grids -->
+<gridsize name="4 pts (paper)" value="4"/>
+<gridsize name="12 pts (paper)" value="12"/>
+</ipestyle>

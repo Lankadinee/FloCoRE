@@ -1,0 +1,40 @@
+[project]
+name = "flocore"
+version = "0.2.0"
+description = "FloCoRE v2: per-table cardinality estimation with a flow copula (amortised velocity field trained by OT flow matching), a build-calibrated drift dial, and an index-free GPU join engine."
+readme = "README.md"
+requires-python = ">=3.12"
+# Pinned to the versions the reference results were produced with (numerics).
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "pandas==3.0.3",
+    "pyarrow==24.0.0",
+    "scikit-learn==1.9.0",
+    "torch==2.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "pytest>=8",
+]
+
+[project.scripts]
+flocore = "flocore.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["flocore*"]
+
+# torch 2.7.0 + CUDA 12.6 (driver 535 supports CUDA 12.2; cu126 wheels are compatible).
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }

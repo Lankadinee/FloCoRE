@@ -1,0 +1,303 @@
+{
+ "data": "/datadrive500/TPCDS/cardinality-estimation-data/original_data/tpcds_uniform",
+ "base_manifest": "queries/tpcds_manifest.json",
+ "seed": 20261031,
+ "n_roots": 24,
+ "col_selectivity_target": 0.806225774829855,
+ "pairs": {
+  "date_dim": [
+   "d_moy",
+   "d_qoy"
+  ],
+  "item": [
+   "i_current_price",
+   "i_wholesale_cost"
+  ],
+  "customer": null,
+  "store": null,
+  "promotion": null,
+  "household_demographics": [
+   "hd_dep_count",
+   "hd_vehicle_count"
+  ],
+  "customer_demographics": [
+   "cd_dep_count",
+   "cd_dep_employed_count"
+  ],
+  "customer_address": null,
+  "time_dim": [
+   "t_hour",
+   "t_time"
+  ],
+  "income_band": null
+ },
+ "dim_predicates": {
+  "customer": {
+   "B": {
+    "pred": "c_birth_year <= 1970",
+    "sel_dim": 0.6565
+   },
+   "B2": {
+    "pred": "c_birth_year <= 1970",
+    "copula": false,
+    "reason": "no numeric gated pair / global model",
+    "sel_dim": 0.6565,
+    "sel_joined_star": 0.6582297288390451,
+    "sel_joined_snowflake": 0.6582395737446977
+   }
+  },
+  "customer_address": {
+   "B": {
+    "pred": "ca_gmt_offset <= -6",
+    "sel_dim": 0.60396
+   },
+   "B2": {
+    "pred": "ca_gmt_offset <= -6",
+    "copula": false,
+    "reason": "no numeric gated pair / global model",
+    "sel_dim": 0.60396,
+    "sel_joined_star": 0.6048961074714007,
+    "sel_joined_snowflake": 0.6022124582019465
+   }
+  },
+  "customer_demographics": {
+   "B": {
+    "pred": "cd_purchase_estimate <= 6500",
+    "sel_dim": 0.65
+   },
+   "B2": {
+    "pred": "cd_dep_count <= 5 AND cd_dep_employed_count <= 5",
+    "copula": true,
+    "pair": [
+     "cd_dep_count",
+     "cd_dep_employed_count"
+    ],
+    "col_preds": [
+     "cd_dep_count <= 5",
+     "cd_dep_employed_count <= 5"
+    ],
+    "col_sel_dim": [
+     0.8571428571428571,
+     0.8571428571428571
+    ],
+    "indep_product": 0.7346938775510203,
+    "sel_dim": 0.7346938775510204,
+    "sel_joined_star": 0.7352791015592257,
+    "sel_joined_snowflake": 0.7331241362278871
+   }
+  },
+  "date_dim": {
+   "B": {
+    "pred": "d_moy <= 8",
+    "sel_dim": 0.6659776314528604
+   },
+   "B2": {
+    "pred": "d_moy <= 10 AND d_qoy <= 3",
+    "copula": true,
+    "pair": [
+     "d_moy",
+     "d_qoy"
+    ],
+    "col_preds": [
+     "d_moy <= 10",
+     "d_qoy <= 3"
+    ],
+    "col_sel_dim": [
+     0.8329888157264302,
+     0.7501676956563402
+    ],
+    "indep_product": 0.624881300401,
+    "sel_dim": 0.7501676956563402,
+    "sel_joined_star": 0.5613899664437949,
+    "sel_joined_snowflake": 0.752495251746444
+   }
+  },
+  "household_demographics": {
+   "B": {
+    "pred": "hd_dep_count <= 6",
+    "sel_dim": 0.7
+   },
+   "B2": {
+    "pred": "hd_dep_count <= 7 AND hd_vehicle_count <= 3",
+    "copula": true,
+    "pair": [
+     "hd_dep_count",
+     "hd_vehicle_count"
+    ],
+    "col_preds": [
+     "hd_dep_count <= 7",
+     "hd_vehicle_count <= 3"
+    ],
+    "col_sel_dim": [
+     0.8,
+     0.8333333333333334
+    ],
+    "indep_product": 0.6666666666666667,
+    "sel_dim": 0.6666666666666666,
+    "sel_joined_star": 0.6649563090360597,
+    "sel_joined_snowflake": 0.6652623198574036
+   }
+  },
+  "income_band": {
+   "B": {
+    "pred": "ib_lower_bound <= 120001",
+    "sel_dim": 0.65
+   },
+   "B2": {
+    "pred": "ib_lower_bound <= 120001",
+    "copula": false,
+    "reason": "no numeric gated pair / global model",
+    "sel_dim": 0.65,
+    "sel_joined_snowflake": 0.6511058713295952
+   }
+  },
+  "item": {
+   "B": {
+    "pred": "i_current_price <= 5.9800",
+    "sel_dim": 0.65
+   },
+   "B2": {
+    "pred": "i_current_price <= 8.5700 AND i_wholesale_cost <= 5.3900",
+    "copula": true,
+    "pair": [
+     "i_current_price",
+     "i_wholesale_cost"
+    ],
+    "col_preds": [
+     "i_current_price <= 8.5700",
+     "i_wholesale_cost <= 5.3900"
+    ],
+    "col_sel_dim": [
+     0.8062222222222222,
+     0.806
+    ],
+    "indep_product": 0.6498151111111111,
+    "sel_dim": 0.7362777777777778,
+    "sel_joined_star": 0.7467359145929315
+   }
+  },
+  "promotion": {
+   "B": {
+    "pred": "p_channel_dmail = 'Y'",
+    "sel_dim": 0.5266666666666666
+   },
+   "B2": {
+    "pred": "p_channel_dmail = 'Y'",
+    "copula": false,
+    "reason": "no numeric gated pair / global model",
+    "sel_dim": 0.5266666666666666,
+    "sel_joined_star": 0.5263841901538109
+   }
+  },
+  "store": {
+   "B": {
+    "pred": "s_number_employees <= 288",
+    "sel_dim": 0.6666666666666666
+   },
+   "B2": {
+    "pred": "s_number_employees <= 288",
+    "copula": false,
+    "reason": "no numeric gated pair / global model",
+    "sel_dim": 0.6666666666666666,
+    "sel_joined_star": 0.6663611068602449
+   }
+  },
+  "time_dim": {
+   "B": {
+    "pred": "t_hour <= 15",
+    "sel_dim": 0.6666666666666666
+   },
+   "B2": {
+    "pred": "t_hour <= 18 AND t_time <= 69657",
+    "copula": true,
+    "pair": [
+     "t_hour",
+     "t_time"
+    ],
+    "col_preds": [
+     "t_hour <= 18",
+     "t_time <= 69657"
+    ],
+    "col_sel_dim": [
+     0.7916666666666666,
+     0.8062268518518518
+    ],
+    "indep_product": 0.638262924382716,
+    "sel_dim": 0.7916666666666666,
+    "sel_joined_star": 0.8794111846835696
+   }
+  }
+ },
+ "shapes": {
+  "star": [
+   [
+    "date_dim",
+    "store_sales.ss_sold_date_sk = date_dim.d_date_sk"
+   ],
+   [
+    "item",
+    "store_sales.ss_item_sk = item.i_item_sk"
+   ],
+   [
+    "customer",
+    "store_sales.ss_customer_sk = customer.c_customer_sk"
+   ],
+   [
+    "store",
+    "store_sales.ss_store_sk = store.s_store_sk"
+   ],
+   [
+    "promotion",
+    "store_sales.ss_promo_sk = promotion.p_promo_sk"
+   ],
+   [
+    "household_demographics",
+    "store_sales.ss_hdemo_sk = household_demographics.hd_demo_sk"
+   ],
+   [
+    "customer_demographics",
+    "store_sales.ss_cdemo_sk = customer_demographics.cd_demo_sk"
+   ],
+   [
+    "customer_address",
+    "store_sales.ss_addr_sk = customer_address.ca_address_sk"
+   ],
+   [
+    "time_dim",
+    "store_sales.ss_sold_time_sk = time_dim.t_time_sk"
+   ]
+  ],
+  "snowflake": [
+   [
+    "customer",
+    "store_sales.ss_customer_sk = customer.c_customer_sk"
+   ],
+   [
+    "household_demographics",
+    "customer.c_current_hdemo_sk = household_demographics.hd_demo_sk"
+   ],
+   [
+    "income_band",
+    "household_demographics.hd_income_band_sk = income_band.ib_income_band_sk"
+   ],
+   [
+    "customer_address",
+    "customer.c_current_addr_sk = customer_address.ca_address_sk"
+   ],
+   [
+    "customer_demographics",
+    "customer.c_current_cdemo_sk = customer_demographics.cd_demo_sk"
+   ],
+   [
+    "date_dim",
+    "customer.c_first_sales_date_sk = date_dim.d_date_sk"
+   ]
+  ]
+ },
+ "true_zero": [],
+ "model_for_gate": "runs_auto2/models/tpcds_s1234.pt",
+ "duckdb": "1.5.2",
+ "flocore_commit": "9b477143e07f08459983153c007e73059a4d46ba",
+ "generated": "2026-11-09T13:01:27Z",
+ "seconds": 24.7
+}

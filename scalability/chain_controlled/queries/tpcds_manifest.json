@@ -1,0 +1,429 @@
+{
+ "data": "/datadrive500/TPCDS/cardinality-estimation-data/original_data/tpcds_uniform",
+ "seed": 20261031,
+ "n_roots": 24,
+ "roots_drawn": 24,
+ "quantiles": [
+  0.1,
+  0.25,
+  0.5,
+  0.75,
+  0.9
+ ],
+ "root_cols": [
+  "ss_sales_price",
+  "ss_quantity",
+  "ss_ext_sales_price",
+  "ss_net_profit",
+  "ss_wholesale_cost",
+  "ss_list_price"
+ ],
+ "root_quantiles": {
+  "ss_sales_price": [
+   3.1400000000000006,
+   10.08,
+   27.62,
+   56.85,
+   88.88
+  ],
+  "ss_quantity": [
+   11.0,
+   26.0,
+   51.0,
+   76.0,
+   91.0
+  ],
+  "ss_ext_sales_price": [
+   80.74,
+   306.45,
+   1040.74,
+   2677.68,
+   5052.75
+  ],
+  "ss_net_profit": [
+   -3137.52,
+   -1472.68,
+   -374.36,
+   9.42,
+   629.06
+  ],
+  "ss_wholesale_cost": [
+   10.87,
+   25.73,
+   50.53,
+   75.3,
+   90.14
+  ],
+  "ss_list_price": [
+   15.66,
+   37.09,
+   72.78,
+   109.17,
+   140.64
+  ]
+ },
+ "roots": [
+  {
+   "id": 0,
+   "conds": [
+    "ss_quantity <= 26.0000",
+    "ss_net_profit <= -374.3600"
+   ],
+   "root_true": 182453,
+   "root_selectivity": 0.06334285051680251
+  },
+  {
+   "id": 1,
+   "conds": [
+    "ss_quantity <= 26.0000",
+    "ss_list_price >= 37.0900"
+   ],
+   "root_true": 523508,
+   "root_selectivity": 0.18174811588929887
+  },
+  {
+   "id": 2,
+   "conds": [
+    "ss_quantity >= 26.0000",
+    "ss_quantity <= 76.0000"
+   ],
+   "root_true": 1402341,
+   "root_selectivity": 0.4868556633027867
+  },
+  {
+   "id": 3,
+   "conds": [
+    "ss_list_price >= 15.6600",
+    "ss_list_price <= 37.0900",
+    "ss_ext_sales_price <= 5052.7500"
+   ],
+   "root_true": 403175,
+   "root_selectivity": 0.1399716845275871
+  },
+  {
+   "id": 4,
+   "conds": [
+    "ss_list_price >= 109.1700"
+   ],
+   "root_true": 687767,
+   "root_selectivity": 0.23877449135607365
+  },
+  {
+   "id": 5,
+   "conds": [
+    "ss_ext_sales_price >= 1040.7400",
+    "ss_net_profit >= -374.3600",
+    "ss_net_profit <= 9.4200",
+    "ss_list_price <= 109.1700"
+   ],
+   "root_true": 111785,
+   "root_selectivity": 0.03880879209999708
+  },
+  {
+   "id": 6,
+   "conds": [
+    "ss_sales_price >= 3.1400"
+   ],
+   "root_true": 2475833,
+   "root_selectivity": 0.8595436612364099
+  },
+  {
+   "id": 7,
+   "conds": [
+    "ss_net_profit >= -1472.6800",
+    "ss_net_profit <= 629.0600",
+    "ss_sales_price <= 10.0800"
+   ],
+   "root_true": 487723,
+   "root_selectivity": 0.16932451142270322
+  },
+  {
+   "id": 8,
+   "conds": [
+    "ss_quantity >= 11.0000",
+    "ss_quantity <= 26.0000",
+    "ss_sales_price >= 3.1400",
+    "ss_sales_price <= 10.0800",
+    "ss_list_price >= 72.7800",
+    "ss_list_price <= 109.1700"
+   ],
+   "root_true": 8077,
+   "root_selectivity": 0.0028041205330918855
+  },
+  {
+   "id": 9,
+   "conds": [
+    "ss_wholesale_cost >= 25.7300",
+    "ss_quantity <= 91.0000",
+    "ss_sales_price >= 10.0800"
+   ],
+   "root_true": 1572556,
+   "root_selectivity": 0.5459498042635685
+  },
+  {
+   "id": 10,
+   "conds": [
+    "ss_wholesale_cost >= 25.7300",
+    "ss_list_price <= 109.1700",
+    "ss_sales_price <= 10.0800"
+   ],
+   "root_true": 209407,
+   "root_selectivity": 0.07270056561510121
+  },
+  {
+   "id": 11,
+   "conds": [
+    "ss_sales_price >= 10.0800",
+    "ss_list_price >= 37.0900",
+    "ss_wholesale_cost >= 50.5300",
+    "ss_wholesale_cost <= 90.1400"
+   ],
+   "root_true": 948838,
+   "root_selectivity": 0.329411429785544
+  },
+  {
+   "id": 12,
+   "conds": [
+    "ss_list_price >= 37.0900",
+    "ss_ext_sales_price >= 1040.7400",
+    "ss_ext_sales_price <= 5052.7500",
+    "ss_quantity >= 26.0000",
+    "ss_quantity <= 51.0000"
+   ],
+   "root_true": 317958,
+   "root_selectivity": 0.11038659854659277
+  },
+  {
+   "id": 13,
+   "conds": [
+    "ss_list_price >= 15.6600",
+    "ss_list_price <= 140.6400",
+    "ss_net_profit <= 9.4200"
+   ],
+   "root_true": 1628137,
+   "root_selectivity": 0.5652460557616223
+  },
+  {
+   "id": 14,
+   "conds": [
+    "ss_net_profit <= -374.3600",
+    "ss_wholesale_cost >= 25.7300",
+    "ss_wholesale_cost <= 50.5300",
+    "ss_ext_sales_price <= 2677.6800"
+   ],
+   "root_true": 318027,
+   "root_selectivity": 0.11041055351957572
+  },
+  {
+   "id": 15,
+   "conds": [
+    "ss_ext_sales_price <= 306.4500",
+    "ss_net_profit >= -374.3600",
+    "ss_net_profit <= 629.0600"
+   ],
+   "root_true": 404093,
+   "root_selectivity": 0.14029038982031689
+  },
+  {
+   "id": 16,
+   "conds": [
+    "ss_wholesale_cost <= 25.7300",
+    "ss_quantity >= 51.0000",
+    "ss_quantity <= 91.0000",
+    "ss_net_profit >= -374.3600"
+   ],
+   "root_true": 165567,
+   "root_selectivity": 0.0574804784328865
+  },
+  {
+   "id": 17,
+   "conds": [
+    "ss_ext_sales_price >= 1040.7400",
+    "ss_ext_sales_price <= 2677.6800"
+   ],
+   "root_true": 687520,
+   "root_selectivity": 0.2386887394962651
+  },
+  {
+   "id": 18,
+   "conds": [
+    "ss_ext_sales_price >= 80.7400",
+    "ss_ext_sales_price <= 2677.6800"
+   ],
+   "root_true": 1787553,
+   "root_selectivity": 0.6205910698638107
+  },
+  {
+   "id": 19,
+   "conds": [
+    "ss_quantity >= 11.0000",
+    "ss_quantity <= 26.0000"
+   ],
+   "root_true": 439987,
+   "root_selectivity": 0.15275183620075516
+  },
+  {
+   "id": 20,
+   "conds": [
+    "ss_quantity >= 51.0000",
+    "ss_sales_price <= 56.8500"
+   ],
+   "root_true": 1007370,
+   "root_selectivity": 0.349732190345521
+  },
+  {
+   "id": 21,
+   "conds": [
+    "ss_list_price >= 15.6600",
+    "ss_ext_sales_price <= 1040.7400",
+    "ss_quantity <= 51.0000"
+   ],
+   "root_true": 776991,
+   "root_selectivity": 0.26975070163768694
+  },
+  {
+   "id": 22,
+   "conds": [
+    "ss_quantity >= 11.0000",
+    "ss_quantity <= 76.0000",
+    "ss_wholesale_cost >= 50.5300",
+    "ss_wholesale_cost <= 90.1400",
+    "ss_sales_price >= 10.0800",
+    "ss_sales_price <= 88.8800"
+   ],
+   "root_true": 513627,
+   "root_selectivity": 0.1783176943234352
+  },
+  {
+   "id": 23,
+   "conds": [
+    "ss_wholesale_cost >= 50.5300",
+    "ss_wholesale_cost <= 90.1400"
+   ],
+   "root_true": 1100330,
+   "root_selectivity": 0.3820054409034288
+  }
+ ],
+ "dim_selectivity_target": 0.65,
+ "dim_predicates": {
+  "date_dim": {
+   "pred": "d_moy <= 8",
+   "selectivity": 0.6659776314528604,
+   "rows": 73049
+  },
+  "item": {
+   "pred": "i_current_price <= 5.9800",
+   "selectivity": 0.65,
+   "rows": 18000
+  },
+  "customer": {
+   "pred": "c_birth_year <= 1970",
+   "selectivity": 0.6565,
+   "rows": 100000
+  },
+  "store": {
+   "pred": "s_number_employees <= 288",
+   "selectivity": 0.6666666666666666,
+   "rows": 12
+  },
+  "promotion": {
+   "pred": "p_channel_dmail = 'Y'",
+   "selectivity": 0.5266666666666666,
+   "rows": 300
+  },
+  "household_demographics": {
+   "pred": "hd_dep_count <= 6",
+   "selectivity": 0.7,
+   "rows": 7200
+  },
+  "customer_demographics": {
+   "pred": "cd_purchase_estimate <= 6500",
+   "selectivity": 0.65,
+   "rows": 1920800
+  },
+  "customer_address": {
+   "pred": "ca_gmt_offset <= -6",
+   "selectivity": 0.60396,
+   "rows": 50000
+  },
+  "time_dim": {
+   "pred": "t_hour <= 15",
+   "selectivity": 0.6666666666666666,
+   "rows": 86400
+  },
+  "income_band": {
+   "pred": "ib_lower_bound <= 120001",
+   "selectivity": 0.65,
+   "rows": 20
+  }
+ },
+ "star": [
+  [
+   "date_dim",
+   "store_sales.ss_sold_date_sk = date_dim.d_date_sk"
+  ],
+  [
+   "item",
+   "store_sales.ss_item_sk = item.i_item_sk"
+  ],
+  [
+   "customer",
+   "store_sales.ss_customer_sk = customer.c_customer_sk"
+  ],
+  [
+   "store",
+   "store_sales.ss_store_sk = store.s_store_sk"
+  ],
+  [
+   "promotion",
+   "store_sales.ss_promo_sk = promotion.p_promo_sk"
+  ],
+  [
+   "household_demographics",
+   "store_sales.ss_hdemo_sk = household_demographics.hd_demo_sk"
+  ],
+  [
+   "customer_demographics",
+   "store_sales.ss_cdemo_sk = customer_demographics.cd_demo_sk"
+  ],
+  [
+   "customer_address",
+   "store_sales.ss_addr_sk = customer_address.ca_address_sk"
+  ],
+  [
+   "time_dim",
+   "store_sales.ss_sold_time_sk = time_dim.t_time_sk"
+  ]
+ ],
+ "snowflake": [
+  [
+   "customer",
+   "store_sales.ss_customer_sk = customer.c_customer_sk"
+  ],
+  [
+   "household_demographics",
+   "customer.c_current_hdemo_sk = household_demographics.hd_demo_sk"
+  ],
+  [
+   "income_band",
+   "household_demographics.hd_income_band_sk = income_band.ib_income_band_sk"
+  ],
+  [
+   "customer_address",
+   "customer.c_current_addr_sk = customer_address.ca_address_sk"
+  ],
+  [
+   "customer_demographics",
+   "customer.c_current_cdemo_sk = customer_demographics.cd_demo_sk"
+  ],
+  [
+   "date_dim",
+   "customer.c_first_sales_date_sk = date_dim.d_date_sk"
+  ]
+ ],
+ "fact_rows": 2880404,
+ "duckdb": "1.5.2",
+ "flocore_commit": "65509ba675d46751d6157d941ede64cd688c039e",
+ "generated": "2026-10-31T11:54:15Z",
+ "seconds": 48.1
+}

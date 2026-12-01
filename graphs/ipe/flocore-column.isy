@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE ipestyle SYSTEM "ipe.dtd">
+<!-- Layout override for single-column figures: frame = \columnwidth = 241.147pt = 240.25bp.
+     Use on top of flocore.isy. -->
+<ipestyle name="flocore-column">
+<layout paper="240.25 200" origin="0 0" frame="240.25 200" crop="yes"/>
+</ipestyle>

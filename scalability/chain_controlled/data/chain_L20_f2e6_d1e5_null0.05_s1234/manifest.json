@@ -1,0 +1,378 @@
+{
+ "cell": "chain_L20_f2e6_d1e5_null0.05_s1234",
+ "kind": "chain",
+ "length": 20,
+ "fact_rows": 2000000,
+ "dim_rows": 100000,
+ "dangling": 0.05,
+ "seed": 1234,
+ "n_cats": 8,
+ "v1_parent_weight": 0.6,
+ "order": [
+  "t1",
+  "t2",
+  "t3",
+  "t4",
+  "t5",
+  "t6",
+  "t7",
+  "t8",
+  "t9",
+  "t10",
+  "t11",
+  "t12",
+  "t13",
+  "t14",
+  "t15",
+  "t16",
+  "t17",
+  "t18",
+  "t19",
+  "t20"
+ ],
+ "schema": {
+  "t20": {
+   "keys": [
+    "t20key"
+   ],
+   "primary": "t20key",
+   "attrs": [
+    "t20_v1",
+    "t20_v2",
+    "t20_c1"
+   ]
+  },
+  "t19": {
+   "keys": [
+    "t19key",
+    "t20key"
+   ],
+   "primary": "t19key",
+   "attrs": [
+    "t19_v1",
+    "t19_v2",
+    "t19_c1"
+   ]
+  },
+  "t18": {
+   "keys": [
+    "t18key",
+    "t19key"
+   ],
+   "primary": "t18key",
+   "attrs": [
+    "t18_v1",
+    "t18_v2",
+    "t18_c1"
+   ]
+  },
+  "t17": {
+   "keys": [
+    "t17key",
+    "t18key"
+   ],
+   "primary": "t17key",
+   "attrs": [
+    "t17_v1",
+    "t17_v2",
+    "t17_c1"
+   ]
+  },
+  "t16": {
+   "keys": [
+    "t16key",
+    "t17key"
+   ],
+   "primary": "t16key",
+   "attrs": [
+    "t16_v1",
+    "t16_v2",
+    "t16_c1"
+   ]
+  },
+  "t15": {
+   "keys": [
+    "t15key",
+    "t16key"
+   ],
+   "primary": "t15key",
+   "attrs": [
+    "t15_v1",
+    "t15_v2",
+    "t15_c1"
+   ]
+  },
+  "t14": {
+   "keys": [
+    "t14key",
+    "t15key"
+   ],
+   "primary": "t14key",
+   "attrs": [
+    "t14_v1",
+    "t14_v2",
+    "t14_c1"
+   ]
+  },
+  "t13": {
+   "keys": [
+    "t13key",
+    "t14key"
+   ],
+   "primary": "t13key",
+   "attrs": [
+    "t13_v1",
+    "t13_v2",
+    "t13_c1"
+   ]
+  },
+  "t12": {
+   "keys": [
+    "t12key",
+    "t13key"
+   ],
+   "primary": "t12key",
+   "attrs": [
+    "t12_v1",
+    "t12_v2",
+    "t12_c1"
+   ]
+  },
+  "t11": {
+   "keys": [
+    "t11key",
+    "t12key"
+   ],
+   "primary": "t11key",
+   "attrs": [
+    "t11_v1",
+    "t11_v2",
+    "t11_c1"
+   ]
+  },
+  "t10": {
+   "keys": [
+    "t10key",
+    "t11key"
+   ],
+   "primary": "t10key",
+   "attrs": [
+    "t10_v1",
+    "t10_v2",
+    "t10_c1"
+   ]
+  },
+  "t9": {
+   "keys": [
+    "t9key",
+    "t10key"
+   ],
+   "primary": "t9key",
+   "attrs": [
+    "t9_v1",
+    "t9_v2",
+    "t9_c1"
+   ]
+  },
+  "t8": {
+   "keys": [
+    "t8key",
+    "t9key"
+   ],
+   "primary": "t8key",
+   "attrs": [
+    "t8_v1",
+    "t8_v2",
+    "t8_c1"
+   ]
+  },
+  "t7": {
+   "keys": [
+    "t7key",
+    "t8key"
+   ],
+   "primary": "t7key",
+   "attrs": [
+    "t7_v1",
+    "t7_v2",
+    "t7_c1"
+   ]
+  },
+  "t6": {
+   "keys": [
+    "t6key",
+    "t7key"
+   ],
+   "primary": "t6key",
+   "attrs": [
+    "t6_v1",
+    "t6_v2",
+    "t6_c1"
+   ]
+  },
+  "t5": {
+   "keys": [
+    "t5key",
+    "t6key"
+   ],
+   "primary": "t5key",
+   "attrs": [
+    "t5_v1",
+    "t5_v2",
+    "t5_c1"
+   ]
+  },
+  "t4": {
+   "keys": [
+    "t4key",
+    "t5key"
+   ],
+   "primary": "t4key",
+   "attrs": [
+    "t4_v1",
+    "t4_v2",
+    "t4_c1"
+   ]
+  },
+  "t3": {
+   "keys": [
+    "t3key",
+    "t4key"
+   ],
+   "primary": "t3key",
+   "attrs": [
+    "t3_v1",
+    "t3_v2",
+    "t3_c1"
+   ]
+  },
+  "t2": {
+   "keys": [
+    "t2key",
+    "t3key"
+   ],
+   "primary": "t2key",
+   "attrs": [
+    "t2_v1",
+    "t2_v2",
+    "t2_c1"
+   ]
+  },
+  "t1": {
+   "keys": [
+    "t2key"
+   ],
+   "primary": null,
+   "attrs": [
+    "t1_v1",
+    "t1_v2",
+    "t1_c1"
+   ]
+  }
+ },
+ "tables": {
+  "t20": {
+   "rows": 100000,
+   "bytes": 2258258,
+   "null_fk": 0.0
+  },
+  "t19": {
+   "rows": 100000,
+   "bytes": 2640061,
+   "null_fk": 0.05005
+  },
+  "t18": {
+   "rows": 100000,
+   "bytes": 2641339,
+   "null_fk": 0.05035
+  },
+  "t17": {
+   "rows": 100000,
+   "bytes": 2640892,
+   "null_fk": 0.05091
+  },
+  "t16": {
+   "rows": 100000,
+   "bytes": 2641923,
+   "null_fk": 0.05037
+  },
+  "t15": {
+   "rows": 100000,
+   "bytes": 2641497,
+   "null_fk": 0.05033
+  },
+  "t14": {
+   "rows": 100000,
+   "bytes": 2641514,
+   "null_fk": 0.05028
+  },
+  "t13": {
+   "rows": 100000,
+   "bytes": 2640302,
+   "null_fk": 0.05091
+  },
+  "t12": {
+   "rows": 100000,
+   "bytes": 2641598,
+   "null_fk": 0.04965
+  },
+  "t11": {
+   "rows": 100000,
+   "bytes": 2641909,
+   "null_fk": 0.04998
+  },
+  "t10": {
+   "rows": 100000,
+   "bytes": 2642164,
+   "null_fk": 0.05079
+  },
+  "t9": {
+   "rows": 100000,
+   "bytes": 2642203,
+   "null_fk": 0.04925
+  },
+  "t8": {
+   "rows": 100000,
+   "bytes": 2641887,
+   "null_fk": 0.049
+  },
+  "t7": {
+   "rows": 100000,
+   "bytes": 2641968,
+   "null_fk": 0.04813
+  },
+  "t6": {
+   "rows": 100000,
+   "bytes": 2641950,
+   "null_fk": 0.04904
+  },
+  "t5": {
+   "rows": 100000,
+   "bytes": 2640310,
+   "null_fk": 0.05038
+  },
+  "t4": {
+   "rows": 100000,
+   "bytes": 2640925,
+   "null_fk": 0.04973
+  },
+  "t3": {
+   "rows": 100000,
+   "bytes": 2641585,
+   "null_fk": 0.05095
+  },
+  "t2": {
+   "rows": 100000,
+   "bytes": 2640287,
+   "null_fk": 0.05077
+  },
+  "t1": {
+   "rows": 2000000,
+   "bytes": 37301311,
+   "null_fk": 0.049918
+  }
+ },
+ "flocore_commit": "65509ba675d46751d6157d941ede64cd688c039e",
+ "generated": "2026-10-31T11:49:44Z",
+ "seconds": 1.3
+}
